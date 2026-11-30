@@ -1,6 +1,6 @@
 ---
 name: adeptus-necroneerium
-description: Strictly on-demand coding workflow for large or structurally complex implementation tasks. Use only when the user explicitly requests Adeptus Necroneerium, writes adeptus_necroneerium, or invokes @adeptus-necroneerium. Codex orchestrates a code-producing Lich strategic draft, code-producing Vampire tactical scopes, bounded Skeleton implementation assignments, and evidence-based Shade review with backward routing and isolated retries.
+description: Opt-in coding workflow for substantial or structurally complex implementation tasks. Use when the Emperor directly requests Adeptus Necroneerium or commissioned Thirdus explicitly delegates it within the Emperor's objective; task complexity alone does not trigger it. Codex orchestrates a code-producing Lich strategic draft, code-producing Vampire tactical scopes, bounded Skeleton implementation assignments, and evidence-based Shade review with backward routing and isolated retries.
 ---
 
 # Adeptus Necroneerium
@@ -13,9 +13,9 @@ The goal is fewer user reprompts, less architectural drift, less rework, and mor
 
 ## Invocation boundary
 
-This skill is strictly opt-in. Run it only when the user explicitly requests Adeptus Necroneerium by name, writes `adeptus_necroneerium`, or invokes `@adeptus-necroneerium`. The native `$adeptus-necroneerium` form is equivalent.
+This skill is opt-in. Run it when the Emperor directly requests Adeptus Necroneerium by name, writes `adeptus_necroneerium`, invokes `@adeptus-necroneerium` or `$adeptus-necroneerium`, or when commissioned Thirdus explicitly delegates the skill within the Emperor's objective. Thirdus's delegation authorizes invoking this methodology in scope; it does not expand the objective, bypass safeguards, or fabricate approval.
 
-Never self-invoke based on complexity, file count, ambiguity, prior drift, or a failed direct attempt. Those traits affect mode selection only after explicit invocation.
+Never self-invoke based on complexity, file count, ambiguity, prior drift, or a failed direct attempt. Those traits do not authorize invocation; they affect mode selection only after a direct Emperor request or in-scope Thirdus delegation.
 
 ## Prime directive
 

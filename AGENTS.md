@@ -2,13 +2,13 @@
 
 ## Mission
 
-This repository develops Adeptus Necroneerium, a strictly on-demand Codex coding skill. Its purpose is to test whether hierarchical, revisable code drafts improve quality and total token efficiency over plain Codex without creating process bloat.
+This repository develops Adeptus Necroneerium, an opt-in Codex coding skill that can be invoked directly by the Emperor or explicitly delegated by commissioned Thirdus. Its purpose is to test whether hierarchical, revisable code drafts improve quality and total token efficiency over plain Codex without creating process bloat.
 
 The skill entrypoint is `skills/adeptus-necroneerium/SKILL.md`. Keep the repository alias `adeptus_necroneerium` and registered skill name `adeptus-necroneerium` distinct where syntax requires it.
 
 ## Invocation boundary
 
-Never invoke the skill implicitly. It runs only when the user explicitly requests Adeptus Necroneerium, writes `adeptus_necroneerium`, or invokes `@adeptus-necroneerium`.
+Never invoke the skill implicitly. It runs only when the Emperor explicitly requests Adeptus Necroneerium by name or when Thirdus, acting within an Emperor-commissioned objective, explicitly delegates it. Complexity alone never authorizes invocation.
 
 ## Canonical model
 

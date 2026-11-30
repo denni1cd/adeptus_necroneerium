@@ -8,7 +8,7 @@ The target is not maximum speed. The target is fewer user corrections, less rewo
 
 ## Scope
 
-The project provides a strictly on-demand Codex plugin and skill. It is not a council, debate framework, roleplay system, or mandatory multi-agent runtime.
+The project provides an opt-in Codex plugin and skill, invoked directly by the Emperor or explicitly delegated by commissioned Thirdus. It is not a council, debate framework, roleplay system, or mandatory multi-agent runtime.
 
 Codex is always the orchestrator. Named roles describe responsibility:
 
@@ -33,7 +33,7 @@ Codex is always the orchestrator. Named roles describe responsibility:
 - Shade independently marks binding items verified, failed, or unverified; failed or unverified items prohibit PASS.
 - Critical findings have stable identities and isolated two-retry budgets.
 - Quality and total token efficiency outrank speed and maximum concurrency.
-- The skill remains strictly opt-in.
+- The skill remains opt-in: it never self-invokes from complexity, and Thirdus may delegate it only within an Emperor-commissioned objective.
 
 ## Structural model
 
