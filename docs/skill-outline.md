@@ -6,7 +6,7 @@ Codex completes a substantial coding request by orchestrating one whole-project 
 
 ## Invocation and modes
 
-The plugin and skill are strictly opt-in. After explicit invocation, Codex chooses the lightest safe mode:
+The plugin and skill remain opt-in. They may be invoked directly by the Emperor or explicitly delegated by commissioned Thirdus within the Emperor's objective. After either valid invocation, Codex chooses the lightest safe mode:
 
 - **Direct:** obvious bounded implementation and direct validation.
 - **Tactical:** one Vampire scope with one or more Skeleton assignments and Shade gates.

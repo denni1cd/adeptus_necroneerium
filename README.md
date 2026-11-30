@@ -4,7 +4,7 @@
 
 > Progressive code construction for substantial software work: shape the architecture, define executable contracts, build bounded units, and verify the real result.
 
-Adeptus Necroneerium is a strictly opt-in Codex plugin and coding skill for work that is too large, interconnected, or evolution-heavy for a reliable one-shot implementation.
+Adeptus Necroneerium is an opt-in Codex plugin and coding skill for work that is too large, interconnected, or evolution-heavy for a reliable one-shot implementation. The Emperor may invoke it directly, or commissioned Thirdus may explicitly delegate it within the Emperor's objective.
 
 It gives Codex a lightweight hierarchy of responsibilities—**Lich, Vampire, Skeleton, and Shade**—but keeps every layer pointed at the codebase. Strategic work shapes real structure. Tactical work creates executable contracts and test skeletons. Implementation completes bounded units. Review verifies behavior and routes defects back to the lowest responsible level.
 
@@ -72,7 +72,7 @@ When review finds a critical defect, the repair is routed to the lowest responsi
 
 ## Invocation
 
-The skill never activates implicitly. Invoke it by name:
+The skill never activates implicitly. Invoke it directly by name, or let commissioned Thirdus explicitly invoke it within the objective it was given:
 
 ```text
 Use @adeptus-necroneerium to implement this request:
@@ -81,6 +81,8 @@ Use @adeptus-necroneerium to implement this request:
 ```
 
 The registered skill name is `adeptus-necroneerium`. The repository and prompt alias may also use `adeptus_necroneerium`; the native `$adeptus-necroneerium` form is equivalent.
+
+Thirdus's authority to invoke the skill does not expand the Emperor's objective, grant unrelated approval, or bypass Necroneerium's safeguards.
 
 ## Development and installation
 

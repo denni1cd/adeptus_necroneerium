@@ -25,8 +25,11 @@ class SkillContractTests(unittest.TestCase):
 
     def test_skill_remains_explicitly_opt_in(self) -> None:
         frontmatter = self.skill.split("---", 2)[1]
-        self.assertIn("Use only when the user explicitly requests", frontmatter)
-        self.assertIn("This skill is strictly opt-in", self.skill)
+        self.assertIn("Emperor directly requests Adeptus Necroneerium", frontmatter)
+        self.assertIn("commissioned Thirdus explicitly delegates", frontmatter)
+        self.assertIn("This skill is opt-in", self.skill)
+        self.assertIn("Thirdus's delegation authorizes invoking this methodology in scope", self.skill)
+        self.assertIn("Complexity alone never authorizes invocation", read("AGENTS.md"))
         self.assertIn("allow_implicit_invocation: false", read(
             "skills/adeptus-necroneerium/agents/openai.yaml"
         ))
